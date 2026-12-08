@@ -75,7 +75,7 @@ Across four structured milestones under the **Infosys Springboard Virtual Intern
 * **Pari Patel**
 * **Abisha S**
 * **Sai Sri Venkata Gopi Nukala**
-* **Hara Prasad S**
+* **Hara Prasad Sahu**
 
 *Mentor: NithyaSree | Infosys Springboard Virtual Internship 7.0 (Batch 4)*  
 **Year:** 2026
