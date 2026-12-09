@@ -11,11 +11,11 @@ Built on a cleaned and validated dataset of **100,000 incidents across 53 attrib
 ```text
 ├── Team Member PPT/                   # Individual presentation decks created by team members
 ├── Team Members Report/               # Individual milestone reports submitted by team members
-├── Cyber-Threat-Analytics (3).pbix    # Main Power BI Desktop workbook containing all 7 interactive dashboards
+├── Cyber_Threat_Analytics_Platform_with_Incident_Visualization System.pbix    # Main Power BI Desktop workbook containing all 7 interactive dashboards
 ├── LICENSE                            # MIT License file governing repository usage
 ├── README.md                          # Project documentation, insights, and repository overview
-├── TeamB_Presentation .pptx           # Consolidated team presentation deck
-└── team report.docx                   # Consolidated team project report
+├──Cyber_Threat_Analytics_Platform_with_Incident_Visualization System_TeamB_PPT.pptx           # Consolidated team presentation deck
+└── Cyber_Threat_Analytics_Platform_with_Incident_Visualization System_TeamB_PPT.docx                   # Consolidated team project report
 ```
 
 ---
