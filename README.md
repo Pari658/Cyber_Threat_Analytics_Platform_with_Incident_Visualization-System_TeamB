@@ -11,11 +11,11 @@ Built on a cleaned and validated dataset of **100,000 incidents across 53 attrib
 ```text
 ├── Team Member PPT/                   # Individual presentation decks created by team members
 ├── Team Members Report/               # Individual milestone reports submitted by team members
-├── TeamB_PowerBi_file.pbix             # Main Power BI Desktop workbook containing all 7 interactive dashboards
+├── TeamB_PowerBi_file.pbix            # Main Power BI Desktop workbook containing all 7 interactive dashboards
 ├── LICENSE                            # MIT License file governing repository usage
 ├── README.md                          # Project documentation, insights, and repository overview
-├── TeamB_PPT.pptx                      # Consolidated team presentation deck
-└── TeamB_Report.pdf                    # Consolidated team project report
+├── TeamB_PPT.pptx                     # Consolidated team presentation deck
+└── TeamB_Report.pdf                   # Consolidated team project report
 ```
 
 ---
